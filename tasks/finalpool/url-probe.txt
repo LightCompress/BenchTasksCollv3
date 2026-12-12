@@ -1,1 +1,0 @@
-https://raw.githubusercontent.com/LightCompress/BenchTasksCollv3/finalpool/tasks/finalpool/.write-probe
